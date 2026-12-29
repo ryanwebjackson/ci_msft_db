@@ -8,4 +8,4 @@ if [ ! -f database/Database.sqlproj ]; then
   source ./create_project.sh
 fi
 
-source ./03-build-deploy.sh
+source ./build_and_deploy.sh
