@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -eo pipefail
 
-source ./01-start-sql.sh
+source ./start_sqlserver.sh
 
 # Create the project only if it doesn't exist yet
 if [ ! -f database/Database.sqlproj ]; then
