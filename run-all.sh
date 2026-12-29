@@ -5,7 +5,7 @@ source ./start_sqlserver.sh
 
 # Create the project only if it doesn't exist yet
 if [ ! -f database/Database.sqlproj ]; then
-  source ./02-create-project.sh
+  source ./create_project.sh
 fi
 
 source ./03-build-deploy.sh
